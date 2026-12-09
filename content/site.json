@@ -18,7 +18,7 @@
     "language": "Em português",
     "price": "Lançamento em 2027",
     "image": "/media/capapa.jpeg",
-    "overlayTitle": true
+    "overlayTitle": false
   },
   "agenda": {
     "title": "As páginas também\nnos aproximam.",
